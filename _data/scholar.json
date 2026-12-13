@@ -1,10 +1,10 @@
 {
   "metrics": {
-    "total_citations": 79,
-    "h_index": 5,
+    "total_citations": 80,
+    "h_index": 6,
     "i10_index": 4,
     "publications_count": 13,
-    "last_updated": "2026-12-06T11:54:39.067217+00:00",
+    "last_updated": "2026-12-13T17:39:55.571888+00:00",
     "source": "semantic_scholar",
     "scholar_url": "https://scholar.google.com/citations?user=jIFv3pIAAAAJ"
   },
@@ -66,7 +66,7 @@
     {
       "title": "Causal Graph Profiling via Structural Divergence for Robust Anomaly Detection in Cyber-Physical Systems",
       "year": 2025,
-      "authors": "Arun Vignesh Malarkkan, Hao-Yue Bai, Dong-Jie Wang, Yan-Jie Fu",
+      "authors": "Arun Vignesh Malarkkan, Haoyue Bai, Dong-Jie Wang, Yan-Jie Fu",
       "venue": "BigData Congress [Services Society]",
       "citations": 1,
       "pdf_url": "https://arxiv.org/pdf/2508.09504",
@@ -75,7 +75,7 @@
     {
       "title": "Rethinking Spatio-Temporal Anomaly Detection: A Vision for Causality-Driven Cybersecurity",
       "year": 2025,
-      "authors": "Arun Vignesh Malarkkan, Hao-Yue Bai, Xin-Yuan Wang, Anjali Kaushik, Dong-Jie Wang, Yan-Jie Fu",
+      "authors": "Arun Vignesh Malarkkan, Haoyue Bai, Xin-Yuan Wang, Anjali Kaushik, Dong-Jie Wang, Yan-Jie Fu",
       "venue": "arXiv.org",
       "citations": 10,
       "pdf_url": "",
@@ -93,7 +93,7 @@
     {
       "title": "A Survey on Data-Centric AI: Tabular Learning from Reinforcement Learning and Generative AI Perspective",
       "year": 2025,
-      "authors": "Wang-Yang Ying, Cong Wei, Nan-Xu Gong, Xin-Yuan Wang, Hao-Yue Bai, Arun Vignesh Malarkkan, Sixun Dong, Dong-Jie Wang, Denghui Zhang, Yan-Jie Fu",
+      "authors": "Wang-Yang Ying, Cong Wei, Nan-Xu Gong, Xin-Yuan Wang, Haoyue Bai, Arun Vignesh Malarkkan, Sixun Dong, Dong-Jie Wang, Denghui Zhang, Yan-Jie Fu",
       "venue": "arXiv.org",
       "citations": 21,
       "pdf_url": "",
@@ -102,16 +102,16 @@
     {
       "title": "Incremental Causal Graph Learning for Online Cyberattack Detection in Cyber-Physical Infrastructures",
       "year": 2025,
-      "authors": "Arun Vignesh Malarkkan, Dong-Jie Wang, Hao-Yue Bai, Yan-Jie Fu",
+      "authors": "Arun Vignesh Malarkkan, Dong-Jie Wang, Haoyue Bai, Yan-Jie Fu",
       "venue": "IEEE Transactions on Big Data",
-      "citations": 5,
+      "citations": 6,
       "pdf_url": "https://arxiv.org/pdf/2507.14387",
       "doi": "10.1109/TBDATA.2025.3648314"
     },
     {
       "title": "DELTA: Variational Disentangled Learning for Privacy-Preserving Data Reprogramming",
       "year": 2025,
-      "authors": "Arun Vignesh Malarkkan, Hao-Yue Bai, Anjali Kaushik, Yan-Jie Fu",
+      "authors": "Arun Vignesh Malarkkan, Haoyue Bai, Anjali Kaushik, Yan-Jie Fu",
       "venue": "Industrial Conference on Data Mining",
       "citations": 3,
       "pdf_url": "https://arxiv.org/pdf/2509.00693",
@@ -127,5 +127,5 @@
       "doi": "10.1145/3627673.3680096"
     }
   ],
-  "last_updated": "2026-12-06T11:54:39.067217+00:00"
+  "last_updated": "2026-12-13T17:39:55.571888+00:00"
 }
